@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[48,)"
+license="MIT"
+
+[[mods]]
+modId="pickupnotifier"
+version="1.0.0"
+displayName="Pickup Notifier"
+description='''
+При подборе предмета играет звук и показывает +N [название предмета].
+Если в течение 3 секунд подобрать ещё такой же предмет, число суммируется,
+а надпись висит ещё 3 секунды.
+'''
+# Мод клиентский: можно заходить на сервера без него
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.pickupnotifier]]
+    modId="forge"
+    mandatory=true
+    versionRange="[48,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.pickupnotifier]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.2,1.21)"
+    ordering="NONE"
+    side="CLIENT"

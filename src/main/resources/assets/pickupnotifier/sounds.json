@@ -1,0 +1,10 @@
+{
+  "pickup": {
+    "sounds": [
+      {
+        "name": "pickupnotifier:pickup",
+        "stream": false
+      }
+    ]
+  }
+}
